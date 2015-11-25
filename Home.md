@@ -1,4 +1,3 @@
-Welcome to the LBYEC72-PROJECT- wiki!
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
